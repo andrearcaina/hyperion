@@ -67,8 +67,6 @@ make check
 This runs formatting and imports maintenance, code generation, tests, vet,
 and the builds. Other useful development commands are:
 
-Other useful development commands are:
-
 ```bash
 make generate # regenerate protobuf bindings
 make clean    # remove local binaries
@@ -248,7 +246,7 @@ server supports gRPC health checking and reflection.
     - [x] Leader churn
 - [x] Add the chaos test harness for Kubernetes
 - [x] Expand the Hyperion database setup to five Raft nodes for Docker and Kubernetes
-- [ ] Build and deploy a browser dashboard for visualizing Hyperion and Raft experiments
+- [ ] Build and deploy a browser dashboard on homelab to visualize Hyperion in action
 - [x] Add proper integration tests for entire cluster
 - [x] Extend Testcontainers integration coverage to a five-node Raft cluster
 - [ ] Automate Kubernetes cluster startup for integration tests
