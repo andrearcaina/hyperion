@@ -47,7 +47,7 @@ environment.
 
 You will also need:
 
-- Go 1.26.7 or a compatible newer version
+- Go 1.27.4 or a compatible newer version
 - Docker and Docker Compose for the local cluster and integration tests
 - `kubectl` and [`kind`](https://kind.sigs.k8s.io/) for the Kubernetes workflow
 

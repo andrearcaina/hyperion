@@ -1,6 +1,6 @@
 module github.com/andrearcaina/hyperion
 
-go 1.26.7
+go 1.27.4
 
 require (
 	github.com/dgraph-io/badger/v4 v4.9.1
